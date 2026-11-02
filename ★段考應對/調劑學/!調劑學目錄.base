@@ -1,0 +1,10 @@
+views:
+  - type: table
+    name: 表格
+    filters:
+      and:
+        - file.folder.contains("調劑學")
+        - '!file.fullname.endsWith(".png")'
+    sort:
+      - property: file.folder
+        direction: ASC
